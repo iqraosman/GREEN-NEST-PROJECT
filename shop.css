@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.parent{
+     background-color:rgb(5, 23, 10);
+     padding: 20px 0px;
+    
+}
+
+.feer{
+    display: flex;
+    gap: 4px;
+}
+
+.feer img{
+      width: 55px;
+      height:40px;
+}
+.feer h1{
+    display: flex;
+    justify-content: between;
+    /* gap: 20px; */
+    align-items: center;
+    color:rgb(11, 49, 6);
+
+}
+.feer a{ 
+    text-decoration: none;
+}
+header ul a{
+    text-decoration: none;
+    color: rgb(2, 42, 2);
+}
+header ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    color: rgb(5, 63, 5);
+}
+li{
+    list-style: none;
+}
+ .iqra{
+    border-bottom: 2px solid rgb(17, 78, 17);   
+}
+
+.parent{
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 8px;
+    font-weight: bold;
+    border: none;
+    /* border-radius: 8px; */
+    color: rgb(220, 250, 223);
+    background-color: rgb(195, 205, 195);
+    align-items: center;
+}
+.cart i{
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 16px;
+    color: rgb(17, 78, 17);
+
+}
+.btn{
+    padding: 5px 10px;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    background-color: rgb(17, 78, 17);
+}
+.expo button{
+    background-color: green;
+    border:1px solid back;
+    color: green;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 15px;
+
+}
+.shop{
+    width: 100%;
+    height: 40vh;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.3),rgba(0, 0, 0, 0.3),rgba(0, 0, 0, 0.5)), url("https://i.pinimg.com/736x/8f/e1/d0/8fe1d0436a1af46aff1bb1c882c75f1f.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom: 20px;
+}
+
+.shop{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.main2{
+    margin-left:5px;
+    color: aliceblue;
+        margin-top: 30px;
+
+
+}
+.main h2{
+    padding-bottom: 10px;
+}
+.main p{
+      padding-bottom: 6px;
+}
+.flower{
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr 1fr;
+     gap:10px;
+     margin-top: 50px;
+}
+   .expo{
+    text-align: center;
+    margin-left: 0px;
+   }
+.expo button{
+    background-color: transparent;
+    border:1px solid back;
+    color: green;
+    padding: 10px 5px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 15px;
+
+}
+.reser{
+    background-color: aliceblue;
+    width: 250px;
+    height: 350px; 
+    padding: 8px 10px;
+    border-radius: 20px;
+    margin-left: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.reser p{
+    margin-top: 10px;
+}
+.reser img{
+    width: 200px;
+    height: 250px;
+}
+.lacag{
+color: grey;
+   font-size: 14px;
+ text-decoration: line-through;
+ }
+.reser i{
+    padding: 8px 8px;
+  border-radius: 5px;
+    background-color:white;
+}
+.order i{
+    align-items: center;
+}
