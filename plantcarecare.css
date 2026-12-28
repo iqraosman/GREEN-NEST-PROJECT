@@ -74,3 +74,279 @@ li{
     color: white;
     background-color: rgb(17, 78, 17);
 }
+
+body {
+    color: #18331e;
+    background: #f8faf7;
+}
+
+.care-hero {
+    min-height: 470px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 8%;
+    background: #edf4e8;
+}
+
+.care-hero-text span,
+.section-label,
+.care-banner span,
+.guide-text span {
+    color: #557b3e;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 13px;
+}
+
+.care-hero-text h1 {
+    max-width: 600px;
+    margin: 12px 0;
+    color: #17451f;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.05;
+}
+
+.care-hero-text p {
+    max-width: 530px;
+    margin-bottom: 24px;
+    color: #536158;
+    line-height: 1.7;
+}
+
+.care-hero img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(27, 67, 32, 0.14);
+}
+
+.care-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    background: rgb(17, 78, 17);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 70px 30px;
+}
+
+.care-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.care-intro h2 {
+    margin: 8px 0;
+    font-size: 38px;
+    color: #17451f;
+}
+
+.care-intro p {
+    color: #657067;
+}
+
+.care-basics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 70px;
+}
+
+.basic-card {
+    min-height: 190px;
+    padding: 24px;
+    border: 1px solid #dde7d8;
+    border-radius: 14px;
+    background: white;
+}
+
+.basic-card i {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #5d803d;
+    font-size: 24px;
+}
+
+.basic-card h3 {
+    margin-bottom: 8px;
+}
+
+.basic-card p,
+.guide-text p {
+    color: #687268;
+    line-height: 1.55;
+}
+
+.plant-guides {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.guide-card {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    min-height: 240px;
+    overflow: hidden;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 10px 28px rgba(31, 68, 39, 0.08);
+}
+
+.guide-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #edf3e9;
+}
+
+.guide-text {
+    padding: 24px;
+}
+
+.guide-text h3 {
+    margin: 7px 0 12px;
+    color: #17451f;
+    font-size: 24px;
+}
+
+.guide-text p {
+    margin: 7px 0;
+}
+
+.care-banner {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: center;
+    gap: 35px;
+    margin-top: 70px;
+    padding: 25px;
+    border-radius: 18px;
+    background: #dfead6;
+}
+
+.care-banner img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.care-banner h2 {
+    margin: 8px 0;
+    color: #17451f;
+    font-size: 32px;
+}
+
+.care-banner p {
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+footer {
+    width: 100%;
+    margin-top: 50px;
+    padding: 55px 8% 20px;
+    box-sizing: border-box;
+    background: linear-gradient(rgba(5, 23, 10, 0.82), rgba(5, 23, 10, 0.92)),
+        url("https://i.pinimg.com/736x/e7/71/7c/e7717c7fc80c00af2a9e32584253b0db.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+}
+
+.footer-brand a,
+.footer-column a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-brand h2 {
+    color: #d4efb0;
+    margin-bottom: 12px;
+}
+
+.footer-brand p,
+.footer-column p {
+    color: #e5eee5;
+    line-height: 1.7;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-column h3 {
+    color: #d4efb0;
+    margin-bottom: 6px;
+}
+
+.footer-column a:hover {
+    color: #d4efb0;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    text-align: center;
+    padding-top: 18px;
+    color: #d3ddd3;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .care-hero,
+    .care-banner {
+        grid-template-columns: 1fr;
+    }
+
+    .care-hero {
+        padding: 45px 24px;
+    }
+
+    .care-hero img {
+        height: 280px;
+    }
+
+    .care-basics,
+    .plant-guides {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-card {
+        grid-template-columns: 145px 1fr;
+    }
+
+    .care-banner img {
+        height: 200px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    footer {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
